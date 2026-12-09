@@ -1,2 +1,1 @@
-# carnet-etudes-Ambroise
-Exercice 1
+Je suis actuellement en deuxième année de classe préparatoire à l'INSPEI. Je suis notamment interessé par les applications des sciences surtout mathématiques dans les réalisations réelles. Par ailleurs la lecture et la musique font mes passe-temps
